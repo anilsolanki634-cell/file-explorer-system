@@ -1,0 +1,35 @@
+.app-wrapper {
+  display: flex;
+  height: 100vh;
+  background: #f4f5f7;
+}
+
+.left-panel {
+  width: 280px;
+  background: #1e1e2f;           
+  color: #ffffff;               
+  padding: 20px;
+  border-right: 1px solid #2a2a40;
+  overflow-y: auto;
+  box-shadow: 2px 0 6px rgba(0, 0, 0, 0.1);
+
+}
+
+.right-panel {
+  flex: 1;
+  padding: 20px;
+  overflow-y: auto;
+}
+
+
+@media (max-width: 768px) {
+  .app-wrapper {
+    flex-direction: column;
+  }
+
+  .left-panel {
+    width: 100%;
+    border-right: none;
+    border-bottom: 1px solid #ddd;
+  }
+}
